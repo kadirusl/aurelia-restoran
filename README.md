@@ -13,7 +13,7 @@
 | :--- | :--- |
 | **Proje Adı** | AURELIA — Fine Dining & Gastronomi Web Sitesi |
 | **Geliştirici (Ad Soyad)** | Kadir Uslu |
-| **Öğrenci Numarası** | 24070701045 |
+| **Öğrenci Numarası** | 251030065 |
 | **Üniversite / Bölüm** | İstanbul Arel Üniversitesi — Meslek Yüksekokulu / Bilgisayar Programcılığı |
 | **Ders / Kod** | Web Programlama (`MBLP213`) |
 | **Öğretim Görevlisi** | Öğr. Gör. Betül IŞIK |
