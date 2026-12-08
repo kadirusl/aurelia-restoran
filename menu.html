@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menü | AURELIA Fine Dining</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">AURELIA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="menu.html" class="active">Menü</a></li>
+                <li><a href="yemek-detay.html">Günün Spesiyali</a></li>
+                <li><a href="seflerimiz.html">Şeflerimiz</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="rezervasyon.html">Rezervasyon</a></li>
+                <li><a href="blog.html">Mutfak Sırları</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Gastronomi Menümüz</h2>
+            <p>İçeriğindeki malzemeleri ve hazırlanış hikayesini görmek istediğiniz yemeğin üzerine tıklayın</p>
+        </div>
+
+        <!-- Kategori Butonları -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="tumu">Tümü</button>
+            <button class="filter-btn" data-category="baslangic">Başlangıçlar</button>
+            <button class="filter-btn" data-category="ana-yemek">Ana Yemekler</button>
+            <button class="filter-btn" data-category="tatli">Tatlılar</button>
+        </div>
+
+        <!-- Yemek Kartlarının JavaScript ile Dolacağı Alan -->
+        <div class="grid-3" id="menu-container"></div>
+    </section>
+
+    <!-- Yemek Detay ve Malzemeler Penceresi (Modal) -->
+    <div class="modal-overlay" id="yemekModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <img src="" alt="Yemek Görseli" class="modal-img" id="modalImg">
+            <div class="modal-body">
+                <div>
+                    <span class="modal-info-tag" id="modalKalori"></span>
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDesc" style="font-size: 13px; color: var(--text-muted); margin-bottom: 15px;"></p>
+                    
+                    <h4 style="color: var(--gold); font-size: 15px; border-bottom: 1px solid var(--border-color); padding-bottom: 5px;">İçindekiler & Malzemeler</h4>
+                    <ul class="ingredients-list" id="modalIngredients"></ul>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+                    <span id="modalPrice" style="font-size: 22px; font-weight: bold; color: var(--gold);"></span>
+                    <a href="rezervasyon.html" class="btn-gold" style="padding: 8px 18px; font-size: 12px;">Masa Ayırt</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <span class="logo">AURELIA</span>
+        <p>Nişantaşı, Abdi İpekçi Cad. No: 42, İstanbul | Tel: +90 (212) 555 01 99</p>
+        <p style="margin-top: 10px; font-size: 12px;">© 2026 AURELIA Fine Dining. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <!-- JavaScript Dosyaları -->
+    <script src="js/yemekler.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

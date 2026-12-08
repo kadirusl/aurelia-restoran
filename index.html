@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURELIA | Fine Dining & Gastronomi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">AURELIA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Ana Sayfa</a></li>
+                <li><a href="menu.html">Menü</a></li>
+                <li><a href="yemek-detay.html">Günün Spesiyali</a></li>
+                <li><a href="seflerimiz.html">Şeflerimiz</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="rezervasyon.html">Rezervasyon</a></li>
+                <li><a href="blog.html">Mutfak Sırları</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(18,18,18,0.68), rgba(18,18,18,0.88)), url('images/bonfile.jpg');">
+        <h1>Lezzetin Sanatla Buluştuğu Nokta</h1>
+        <p>Geleneksel tariflerin modern gastronomi teknikleriyle yeniden yorumlandığı eşsiz bir akşam yemeği deneyimine davetlisiniz.</p>
+        <div class="hero-butonlar">
+            <a href="menu.html" class="btn">Menüyü İncele</a>
+            <a href="rezervasyon.html" class="btn">Masa Ayırt</a>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="section-title">
+            <h2>Şefin İmza Tabakları</h2>
+            <p>Mevsimin en taze yerel ürünleriyle hazırlanan öne çıkan lezzetlerimiz</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card" onclick="window.location.href='menu.html'">
+                <img src="images/bonfile.jpg" alt="Trüf Mantarlı Dana Bonfile">
+                <h3>Trüf Mantarlı Dana Bonfile</h3>
+                <p>28 gün dinlendirilmiş dana bonfile, siyah trüf sosu ve ızgara kuşkonmaz eşliğinde.</p>
+                <div class="fiyat">₺1.450</div>
+            </div>
+
+            <div class="card" onclick="window.location.href='menu.html'">
+                <img src="images/deniz-taragi.jpg" alt="Safranlı Deniz Tarağı">
+                <h3>Safranlı Deniz Tarağı</h3>
+                <p>Taze mühürlenmiş deniz tarağı, safran emülsiyonu ve karnabahar kreması.</p>
+                <div class="fiyat">₺1.180</div>
+            </div>
+
+            <div class="card" onclick="window.location.href='menu.html'">
+                <img src="images/sufle.jpg" alt="24 Ayar Altın Varaklı Sufle">
+                <h3>24 Ayar Altın Varaklı Sufle</h3>
+                <p>Belçika bitter çikolatası, yenilebilir altın yaprağı ve Madagaskar vanilyası.</p>
+                <div class="fiyat">₺620</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><span>AURELIA</span> Fine Dining & Gastronomy &copy; 2026 | Tüm Hakları Saklıdır.</p>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

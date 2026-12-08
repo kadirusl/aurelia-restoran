@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günün Spesiyali | AURELIA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">AURELIA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="menu.html">Menü</a></li>
+                <li><a href="yemek-detay.html" class="active">Günün Spesiyali</a></li>
+                <li><a href="seflerimiz.html">Şeflerimiz</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="rezervasyon.html">Rezervasyon</a></li>
+                <li><a href="blog.html">Mutfak Sırları</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <div class="section-title">
+            <h2>Şefin Bugüne Özel Tadım Tabağı</h2>
+            <p>Sadece günlük taze tedarik edilen sınırlı sayıdaki malzemelerle hazırlanır</p>
+        </div>
+
+        <div class="spesiyal-vitrin" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 36px; align-items: center; background: var(--bg-card); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 12px; padding: 32px;">
+            <img src="images/gunun-spesiyali.jpg" alt="Dry-Aged Bonfile & Siyah Trüf Glazür" style="width: 100%; height: 380px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(212, 175, 55, 0.25);">
+            <div>
+                <span class="etiket">GÜNÜN ÖZEL SEÇİMİ • SINIRLI STOK (12 PORSİYON)</span>
+                <h3 style="font-size: 2rem; color: var(--gold); margin: 10px 0 14px;">Dry-Aged Bonfile & Siyah Trüf Glazür</h3>
+                <p style="margin-bottom: 20px; line-height: 1.7;">
+                    Özel dinlendirme dolaplarında 28 gün bekletilmiş yerli dana bonfile, yüksek ateşte mühürlenerek servis edilir. 
+                    45 gün fermente edilmiş siyah sarımsak özü, kemik iliği redüksiyonu ve taze kuşkonmaz ile eşsiz bir denge sunar.
+                </p>
+
+                <h4 style="color: var(--gold); margin-bottom: 10px;">Tabaktaki Malzemeler & Eşlikçiler</h4>
+                <ul class="malzeme-listesi" style="margin-bottom: 25px; list-style: none; padding: 0;">
+                    <li style="margin-bottom: 6px;">• 250 gr 28 Gün Dinlendirilmiş Dana Bonfile</li>
+                    <li style="margin-bottom: 6px;">• Siyah Trüf Mantarı ve Fermente Sarımsak Püresi</li>
+                    <li style="margin-bottom: 6px;">• Izgara Bebek Kuşkonmaz & Taze Dağ Kekiği</li>
+                    <li style="margin-bottom: 6px;">• Tütsülenmiş Deniz Tuzu Kristalleri (Maldon)</li>
+                    <li style="margin-bottom: 6px;">• Kemik İliği ve Demi-Glace Redüksiyonu</li>
+                    <li>• Kalori: 720 kcal | Hazırlanış: 25 Dakika</li>
+                </ul>
+
+                <div style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap;">
+                    <span style="font-size: 1.8rem; color: var(--gold); font-weight: 700;">₺1.650</span>
+                    <a href="rezervasyon.html" class="btn">Bu Tabak İçin Masa Ayırt</a>
+                    <a href="menu.html" style="color: var(--cream); text-decoration: underline;">Tüm Menüye Dön</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><span>AURELIA</span> Fine Dining & Gastronomy &copy; 2026 | Tüm Hakları Saklıdır.</p>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

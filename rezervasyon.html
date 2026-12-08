@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezervasyon | AURELIA Fine Dining</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">AURELIA</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="menu.html">Menü</a></li>
+                <li><a href="yemek-detay.html">Günün Spesiyali</a></li>
+                <li><a href="seflerimiz.html">Şeflerimiz</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="rezervasyon.html" class="active">Rezervasyon</a></li>
+                <li><a href="blog.html">Mutfak Sırları</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <div class="section-title">
+            <h2>Masa Rezervasyonu</h2>
+            <p>Akşam yemeği veya özel davetiniz için yerinizi şimdiden ayırtın</p>
+        </div>
+
+        <div class="form-box">
+            <form id="rezervasyonForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="rezAd">Ad Soyad</label>
+                        <input type="text" id="rezAd" placeholder="Örn: Kadir Uslu" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rezTelefon">Telefon</label>
+                        <input type="tel" id="rezTelefon" placeholder="+90 5xx xxx xx xx" required>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="rezTarih">Tarih</label>
+                        <input type="date" id="rezTarih" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rezSaat">Saat</label>
+                        <select id="rezSaat" required>
+                            <option value="">Saat Seçin</option>
+                            <option value="18:30">18:30</option>
+                            <option value="19:30">19:30</option>
+                            <option value="20:30">20:30</option>
+                            <option value="21:30">21:30</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rezKisi">Misafir Sayısı</label>
+                        <select id="rezKisi" required>
+                            <option value="1" data-label="1 Kişi">1 Kişi</option>
+                            <option value="2" data-label="2 Kişi" selected>2 Kişi</option>
+                            <option value="3" data-label="3 Kişi">3 Kişi</option>
+                            <option value="4" data-label="4 Kişi">4 Kişi</option>
+                            <option value="6" data-label="6 Kişi">6 Kişi</option>
+                            <option value="8" data-label="8+ Kişi (Özel Masa)">8+ Kişi (Özel Masa)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="payment-box">
+                    <h4>Ödeme ve Masa Kapora Seçeneği</h4>
+
+                    <div class="payment-summary">
+                        <span>Masa Ön Ödemesi (Kişi Başı ₺500):</span>
+                        <strong id="kaporaTutar">₺1.000</strong>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="odemeYontemi">Ödeme Tercihi</label>
+                        <select id="odemeYontemi">
+                            <option value="kart">Kart ile Ön Ödeme Yap (Demo)</option>
+                            <option value="mekan">Restoranda Hesap Sırasında Öde</option>
+                        </select>
+                    </div>
+
+                    <div class="card-fields active" id="kartAlanlari">
+                        <div class="form-group">
+                            <label for="kartSahibi">Kart Üzerindeki İsim</label>
+                            <input type="text" id="kartSahibi" placeholder="AD SOYAD">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="kartNo">Kart Numarası</label>
+                            <input type="text" id="kartNo" maxlength="19" placeholder="0000 0000 0000 0000">
+                        </div>
+
+                        <div class="form-grid" style="margin-bottom: 0;">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="kartSk">Son Kullanma (AA/YY)</label>
+                                <input type="text" id="kartSk" maxlength="5" placeholder="12/28">
+                            </div>
+
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label for="kartCvv">CVV</label>
+                                <input type="password" id="kartCvv" maxlength="4" placeholder="***">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="rezNot">Özel İstek veya Alerji Notu</label>
+                    <textarea id="rezNot" rows="4" placeholder="Cam kenarı masa, yıldönümü sürprizi veya alerji bilginiz varsa yazabilirsiniz..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-gold" style="width: 100%;" id="rezSubmitBtn">Ödemeyi Tamamla ve Rezervasyon Yap</button>
+
+                <div class="form-message" id="rezSonuc"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <span class="logo">AURELIA</span>
+        <p>Nişantaşı, Abdi İpekçi Cad. No: 42, İstanbul | Tel: +90 (212) 555 01 99</p>
+        <p style="margin-top: 10px; font-size: 12px;">© 2026 AURELIA Fine Dining. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
